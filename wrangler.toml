@@ -1,0 +1,7 @@
+name = "r2-worker-proxy-api"
+main = "index.ts"
+compatibility_date = "2024-12-01"
+
+[[r2_buckets]]
+binding = "STORAGE_MF"
+bucket_name = "storage-mf"
